@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177640899765",
+    "project_id": "finanzas-personales-e38c9",
+    "storage_bucket": "finanzas-personales-e38c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177640899765:android:1b530db2bc74bb16c4eafc",
+        "android_client_info": {
+          "package_name": "com.juanramirez.finanzas_personales"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMxm4pFYYG4SJwO0I8iDo0Ba_87rPLrMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

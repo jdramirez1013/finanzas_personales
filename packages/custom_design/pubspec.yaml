@@ -1,0 +1,10 @@
+name: custom_design
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
