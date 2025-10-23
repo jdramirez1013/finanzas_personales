@@ -1,4 +1,5 @@
 import 'package:finanzas_personales/screens/create_item/cubit/create_item_cubit.dart';
+import 'package:finanzas_personales/screens/graphics/cubit/graphics_cubit.dart';
 import 'package:finanzas_personales/screens/home/cubit/home_cubit.dart';
 import 'package:finanzas_personales/screens/login/cubit/login_cubit.dart';
 import 'package:finanzas_personales/screens/sign_up/cubit/sign_up_cubit.dart';
@@ -20,6 +21,7 @@ class App extends StatelessWidget {
         BlocProvider(create: (context) => getIt<SignUpCubit>()),
         BlocProvider(create: (context) => getIt<CreateItemCubit>()),
         BlocProvider(create: (context) => getIt<HomeCubit>()),
+        BlocProvider(create: (context) => getIt<GraphicsCubit>()),
       ],
       child: MaterialApp.router(
         theme: theme,

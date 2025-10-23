@@ -1,5 +1,6 @@
 import 'package:finanzas_personales/model/item.dart';
 import 'package:finanzas_personales/screens/create_item/create_item_screen.dart';
+import 'package:finanzas_personales/screens/graphics/graphics_view.dart';
 import 'package:finanzas_personales/screens/home/home.dart';
 import 'package:finanzas_personales/screens/login/login.dart';
 import 'package:finanzas_personales/screens/sign_up/sign_up.dart';
@@ -26,6 +27,12 @@ class NavigationRouter {
         builder: (context, state) {
           Item item = state.extra as Item;
           return CreateItemScreen(item: item);
+        },
+      ),
+      GoRoute(
+        path: "/graphics",
+        builder: (context, state) {
+          return GraphicsView();
         },
       ),
     ];
